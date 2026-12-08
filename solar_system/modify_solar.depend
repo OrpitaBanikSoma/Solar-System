@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1760796815 source:d:\modify_solar\main.cpp
+	<GL/glew.h>
+	<GL/freeglut.h>
+	<cmath>
+	<vector>
+	<string>
+
